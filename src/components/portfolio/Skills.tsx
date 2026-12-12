@@ -3,12 +3,12 @@ import { Section } from "./Section";
 import { Code2, Globe, Database, Wrench, Sparkles, Cpu } from "lucide-react";
 
 const groups = [
-  { icon: Code2, title: "Languages", items: ["JavaScript", "TypeScript", "Python", "C++", "C", "SQL"] },
-  { icon: Sparkles, title: "Frontend", items: ["React", "Next.js", "Vite", "EJS", "Tailwind CSS", "Bootstrap 5", "HTML5", "CSS3"] },
-  { icon: Globe, title: "Backend", items: ["Node.js", "Express.js", "Flask", "FastAPI", "REST API Design", "MVC Architecture"] },
-  { icon: Database, title: "Databases", items: ["MongoDB (Atlas)", "Mongoose", "SQLite"] },
-  { icon: Wrench, title: "Auth / Cloud / DevOps", items: ["Passport.js", "Cloudinary", "Docker", "Git", "GitHub Actions (CI)", "Vercel", "Render"] },
-  { icon: Cpu, title: "Applied AI/ML", items: ["Whisper (Speech-to-Text)", "Ollama (LLM & Embeddings)", "RAG", "Tesseract OCR", "FFmpeg", "ElevenLabs API (TTS)"] },
+  { icon: Code2, title: "Languages", items: ["Python", "JavaScript", "TypeScript", "Java", "C++", "C", "SQL"] },
+  { icon: Sparkles, title: "Frontend", items: ["React", "Next.js", "Vite", "Tailwind CSS", "Context API", "HTML5", "CSS3", "Bootstrap 5", "EJS"] },
+  { icon: Globe, title: "Backend & APIs", items: ["Node.js", "Express.js", "FastAPI", "Flask", "REST API Design", "JWT Auth", "RBAC", "MVC Architecture"] },
+  { icon: Database, title: "Databases", items: ["MongoDB (Atlas)", "Mongoose", "Firebase", "MySQL", "SQLite", "ChromaDB (Vector DB)"] },
+  { icon: Wrench, title: "Auth / Cloud / DevOps", items: ["Passport.js", "Cloudinary", "Docker", "Docker Compose", "Git & GitHub", "GitHub Actions (CI)", "Jenkins (CI/CD)", "Postman", "Vercel", "Netlify", "Render", "Streamlit Cloud", "Oracle Cloud"] },
+  { icon: Cpu, title: "Applied AI/ML", items: ["RAG", "LangChain", "LLMs (Groq, Llama, Ollama)", "Sentence Transformers", "Hugging Face", "YOLO", "OpenCV", "Whisper (Speech-to-Text)", "NLP", "PyTorch", "TensorFlow", "Tesseract OCR", "FFmpeg", "ElevenLabs API (TTS)"] },
 ];
 
 export function Skills() {
@@ -49,9 +49,9 @@ export function Skills() {
         className="mt-5 glass rounded-2xl p-5 flex flex-wrap items-center gap-3"
       >
         <span className="text-xs uppercase tracking-wider text-muted-foreground shrink-0">
-          Also familiar with (coursework):
+          Core CS foundations:
         </span>
-        {["Java", "Data Structures & Algorithms", "OOP", "DBMS"].map((it) => (
+        {["Data Structures & Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Linux Internals"].map((it) => (
           <span key={it} className="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-muted-foreground font-mono">
             {it}
           </span>

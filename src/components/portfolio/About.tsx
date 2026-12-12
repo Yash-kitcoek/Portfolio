@@ -3,10 +3,10 @@ import { Section } from "./Section";
 import { Code, Brain, Layers, Trophy } from "lucide-react";
 
 const stats = [
-  { icon: Code, label: "Projects, Solo-Built & Deployed", value: "3" },
-  { icon: Brain, label: "AI/ML Specialization", value: "B.Tech" },
+  { icon: Code, label: "LeetCode Problems Solved", value: "200+" },
+  { icon: Brain, label: "CGPA · B.Tech (AI & ML)", value: "8.2" },
   { icon: Layers, label: "Primary Stack", value: "MERN" },
-  { icon: Trophy, label: "Certifications", value: "3" },
+  { icon: Trophy, label: "Hackathon & Competition Awards", value: "4" },
 ];
 
 export function About() {
@@ -21,13 +21,13 @@ export function About() {
           className="lg:col-span-3 glass rounded-3xl p-8 md:p-10"
         >
           <p className="text-foreground/90 leading-relaxed mb-4">
-            I'm <span className="text-gradient font-semibold">Yash Gaikwad</span>, a third-year B.Tech Computer Science student specialising in <span className="text-foreground font-medium">Artificial Intelligence & Machine Learning</span> at KIT College of Engineering, Kolhapur. I design, build, and deploy full-stack and AI-powered systems end-to-end — from database schema through production deployment.
+            I'm <span className="text-gradient font-semibold">Yash Gaikwad</span>, a B.Tech Computer Science &amp; Engineering student specialising in <span className="text-foreground font-medium">Artificial Intelligence &amp; Machine Learning</span> at Kolhapur Institute of Technology (CGPA 8.2, graduating 2028). I design, build, and deploy full-stack and AI-powered systems end-to-end — from database schema through production deployment.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            My portfolio spans a property rental platform, AI-assisted campus tooling, multi-source knowledge retrieval, and automated video generation — three built solo and deployed on Vercel and Render, one led as the primary frontend contributor on a college team. I'm comfortable across the stack: REST API design, authentication, relational and NoSQL databases, and applied ML including speech-to-text, embeddings, and LLM-based retrieval.
+            As a Full Stack Developer Intern at Ricoz Innovation I built SolarFlow OS — a role-based solar installation workflow platform on Next.js, Express and MongoDB. My own projects include NutriVision (YOLO food detection, Whisper voice logging and RAG diet coaching), Thinkly (a RAG study assistant) and Lumora (an AI productivity platform), all live and deployed, alongside a property rental platform, a campus lost &amp; found portal and AI tools for video and knowledge retrieval.
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            When I'm not shipping, I'm sharpening DSA fundamentals or going deeper on RAG and applied ML. I'm currently looking for a software engineering internship where I can make a real, measurable impact.
+            I've solved 200+ problems on LeetCode, won and placed at several hackathons, and I'm looking for an SDE, Full-Stack or AI/ML internship where I can ship real features from day one.
           </p>
         </motion.div>
 

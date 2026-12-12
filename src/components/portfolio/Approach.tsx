@@ -15,14 +15,14 @@ const steps = [
     tag: "SECTION B",
     title: "Own it solo, or lead the frontend",
     description:
-      "Three projects built independently start to finish; on team work, taking the frontend end-to-end while integrating teammates' services cleanly.",
+      "Projects built independently start to finish, and team work where I took the frontend end-to-end while integrating teammates' services cleanly.",
   },
   {
     icon: Rocket,
     tag: "SECTION C",
     title: "Ship to production",
     description:
-      "Deployed with real users on Vercel and Render, backed by CI on GitHub Actions — not left as local-only demos.",
+      "Live deployments on Netlify, Render, Vercel and Streamlit Cloud, with Docker setups and CI configuration — not left as local-only demos.",
   },
 ];
 

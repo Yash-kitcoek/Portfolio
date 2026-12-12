@@ -27,7 +27,7 @@ export function Resume() {
         <div className="flex-1">
           <h3 className="font-display text-xl font-bold mb-1">Yash_Gaikwad_Resume.pdf</h3>
           <p className="text-muted-foreground text-sm leading-relaxed">
-            Updated resume covering full-stack projects, technical skills, and education.
+            Updated resume covering my internships, AI and full-stack projects, LeetCode profile, skills and education.
           </p>
         </div>
 
@@ -50,6 +50,12 @@ export function Resume() {
           </a>
         </div>
       </motion.div>
+      <p className="text-center text-xs text-muted-foreground mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+        <span className="uppercase tracking-wider">Role-focused versions:</span>
+        <a href="/Yash_Gaikwad_Resume_SDE.pdf" target="_blank" rel="noreferrer" className="text-primary hover:underline">Software Developer</a>
+        <a href="/Yash_Gaikwad_Resume_FullStack.pdf" target="_blank" rel="noreferrer" className="text-primary hover:underline">Full Stack</a>
+        <a href="/Yash_Gaikwad_Resume_AIML.pdf" target="_blank" rel="noreferrer" className="text-primary hover:underline">AI / ML</a>
+      </p>
     </Section>
   );
 }

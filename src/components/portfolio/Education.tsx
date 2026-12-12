@@ -31,12 +31,13 @@ export function Education() {
                   <GraduationCap className="w-5 h-5 text-primary-foreground" />
                 </div>
                 <div>
-                  <h3 className="font-display text-xl font-semibold">B.Tech in Computer Science (AIML)</h3>
-                  <p className="text-sm text-muted-foreground">Kolhapur Institute of Technology's College of Engineering</p>
+                  <h3 className="font-display text-xl font-semibold">B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
+                  <p className="text-sm text-muted-foreground">Kolhapur Institute of Technology (Autonomous) · CGPA 8.2 / 10</p>
                 </div>
               </div>
+              <p className="text-xs text-muted-foreground font-mono mb-1">HSC: 73.17% · SSC: 90.40% · Languages: English, Hindi, Marathi</p>
               <div className="flex flex-wrap gap-2 mt-4">
-                {["Software Development", "AI / ML", "DSA", "Full Stack"].map((t) => (
+                {["Data Structures & Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Linux Internals", "AI / ML", "Full Stack"].map((t) => (
                   <span key={t} className="text-xs px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20">{t}</span>
                 ))}
               </div>

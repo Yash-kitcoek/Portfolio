@@ -9,6 +9,7 @@ const links = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#approach", label: "Approach" },
+  { href: "#achievements", label: "Achievements" },
   { href: "#resume", label: "Resume" },
   { href: "#contact", label: "Contact" },
 ];
@@ -34,7 +35,7 @@ export function Navbar() {
               // full-stack &amp; ml
             </span>
           </a>
-          <ul className="hidden lg:flex items-center gap-0.5 xl:gap-1">
+          <ul className="hidden xl:flex items-center gap-0.5 xl:gap-1">
             {links.map((l) => (
               <li key={l.href}>
                 <a
@@ -48,12 +49,12 @@ export function Navbar() {
           </ul>
           <a
             href="#contact"
-            className="hidden lg:inline-flex bg-gradient-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-medium hover:shadow-glow transition-shadow shrink-0"
+            className="hidden xl:inline-flex bg-gradient-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-medium hover:shadow-glow transition-shadow shrink-0"
           >
             Hire Me
           </a>
           <button
-            className="lg:hidden text-foreground p-1.5 -mr-1.5"
+            className="xl:hidden text-foreground p-1.5 -mr-1.5"
             onClick={() => setOpen(!open)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
@@ -65,7 +66,7 @@ export function Navbar() {
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="lg:hidden glass-strong mt-2 rounded-2xl p-3 flex flex-col gap-0.5 max-h-[70vh] overflow-y-auto"
+            className="xl:hidden glass-strong mt-2 rounded-2xl p-3 flex flex-col gap-0.5 max-h-[70vh] overflow-y-auto"
           >
             {links.map((l) => (
               <a

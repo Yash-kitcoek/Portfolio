@@ -11,14 +11,14 @@ export function Footer() {
           <p className="text-sm text-muted-foreground mt-3">Designing, building, and shipping — one commit at a time.</p>
         </div>
         <div className="flex flex-wrap gap-x-4 gap-y-2 justify-center text-sm">
-          {["About", "Skills", "Projects", "Approach", "Resume", "Certifications", "Contact"].map((l) => (
+          {["About", "Experience", "Skills", "Projects", "Approach", "Resume", "Achievements", "Contact"].map((l) => (
             <a key={l} href={`#${l.toLowerCase()}`} className="text-muted-foreground hover:text-foreground transition-colors">{l}</a>
           ))}
         </div>
         <div className="flex gap-2 justify-center md:justify-end">
           {[
             { icon: Github, href: "https://github.com/Yash-kitcoek" },
-            { icon: Linkedin, href: "https://www.linkedin.com/in/yash-gaikwad-76412231a/" },
+            { icon: Linkedin, href: "https://www.linkedin.com/in/yash-gaikwad06/" },
             { icon: Code2, href: "https://leetcode.com/u/Yash__12345/" },
           ].map((s, i) => (
             <a key={i} href={s.href} target="_blank" rel="noreferrer" className="w-10 h-10 grid place-items-center rounded-xl bg-white/5 border border-white/10 hover:bg-gradient-primary hover:border-transparent transition-all">

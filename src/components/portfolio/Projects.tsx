@@ -1,8 +1,83 @@
 import { motion } from "framer-motion";
 import { Section } from "./Section";
-import { ExternalLink, Github, MapPin, Search, BrainCircuit, Clapperboard } from "lucide-react";
+import { ExternalLink, Github, MapPin, Search, BrainCircuit, Clapperboard, Utensils, BookOpen, Sparkles, Sun } from "lucide-react";
 
 const projects = [
+  {
+    title: "NutriVision",
+    tag: "AI-Driven Nutrition & Fitness Coach for Indian Meals",
+    status: "Live Deployment",
+    description:
+      "An AI nutrition assistant that detects multi-item Indian meals from a photo, estimates portions and calories, logs meals by voice, and gives RAG-powered diet guidance with allergen and health guardrails — served through a FastAPI REST backend and a React frontend.",
+    tech: ["React", "Vite", "FastAPI", "Python", "YOLO", "Whisper", "ChromaDB", "Hugging Face", "Docker"],
+    features: [
+      "YOLO food detection + portion estimation",
+      "Whisper voice meal logging",
+      "RAG diet coaching (ChromaDB)",
+      "Allergen / health guardrails",
+      "JWT-secured accounts, FastAPI REST API",
+      "Deployed on Render",
+    ],
+    icon: Utensils,
+    demo: "https://nutrivision-complete-fitness-and-diet-0mv9.onrender.com/",
+    github: "https://github.com/Yash-kitcoek/NutriVision-Complete-fitness-and-Diet-coach",
+  },
+  {
+    title: "Thinkly",
+    tag: "AI-Powered Study Assistant (RAG)",
+    status: "Live Deployment",
+    description:
+      "A RAG study assistant: upload PDF, DOCX or TXT notes and get answers in five exam modes, backed by ChromaDB vector search and a Llama model on Groq, with an MCQ generator, chat history and an admin dashboard.",
+    tech: ["Python", "Streamlit", "LangChain", "ChromaDB", "Sentence Transformers", "Groq (Llama)", "SQLite", "Docker"],
+    features: [
+      "5 modes: Viva, Short, Long, Revision, MCQ",
+      "PDF / DOCX / TXT ingestion + chunking",
+      "ChromaDB vector search",
+      "MCQ generator with scoring",
+      "Admin dashboard + chat history",
+      "Docker & Jenkins deployment config",
+    ],
+    icon: BookOpen,
+    demo: "https://thinkly-bq48yufpgvamuyy3fpwxzs.streamlit.app/",
+    github: "https://github.com/Yash-kitcoek/Thinkly",
+  },
+  {
+    title: "Lumora",
+    tag: "AI Productivity Platform",
+    status: "Live Deployment",
+    description:
+      "An AI-powered productivity platform with smart task management, analytics dashboards, and real-time progress tracking.",
+    tech: ["React", "Node.js", "Python", "Firebase"],
+    features: [
+      "Smart task management",
+      "Analytics dashboard",
+      "Real-time progress tracking",
+      "React + Node.js + Firebase",
+      "Deployed on Netlify",
+    ],
+    icon: Sparkles,
+    demo: "https://lumoraaaa.netlify.app/",
+    github: "https://github.com/Yash-kitcoek/Lumora",
+  },
+  {
+    title: "SolarFlow OS",
+    tag: "Solar Installation Workflow Platform",
+    status: "Internship Project · Ricoz",
+    description:
+      "A MERN-style workflow platform for solar installers: project tracking, permit checklists, net-metering applications and contractor milestone payouts, with role-based access for five user roles.",
+    tech: ["Next.js", "Express.js", "MongoDB", "JWT", "RBAC", "zod", "Docker Compose"],
+    features: [
+      "JWT in httpOnly cookies + RBAC",
+      "Permit checklists with overdue flags",
+      "Net-metering tracking + authority scorecard",
+      "Contractor milestone → payout flow",
+      "zod validation, helmet, rate limiting",
+      "Automated backend tests",
+    ],
+    icon: Sun,
+    demo: null,
+    github: "https://github.com/Yash-kitcoek/Ricoz_inn_solarflow_internship",
+  },
   {
     title: "GoTrip",
     tag: "Full-Stack Property Rental Platform",
@@ -88,7 +163,7 @@ export function Projects() {
       index="06"
       eyebrow="Projects"
       title="Featured Work"
-      subtitle="Things I've designed, built, and shipped."
+      subtitle="AI and full-stack systems I've designed, built, and shipped."
     >
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p, i) => (

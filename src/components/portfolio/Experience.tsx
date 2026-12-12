@@ -1,6 +1,11 @@
 import { motion } from "framer-motion";
 import { Section } from "./Section";
-import { Briefcase, Calendar, MapPin } from "lucide-react";
+import { Briefcase, Calendar, MapPin, Github } from "lucide-react";
+
+function monthsSince(y: number, m: number) {
+  const now = new Date();
+  return Math.max(1, (now.getFullYear() - y) * 12 + (now.getMonth() - m) + 1);
+}
 
 const experiences = [
   {
@@ -8,8 +13,9 @@ const experiences = [
     company: "InAmigos Foundation (IAF)",
     type: "Internship",
     period: "Aug 2026 — Present",
-    duration: "1 mo",
+    duration: `${monthsSince(2026, 7)} mos`,
     location: "Kolhapur, Maharashtra, India · Remote",
+    repo: null as string | null,
     bullets: [
       "Developed and maintained AI-powered web applications using modern web technologies.",
       "Worked on frontend and backend development to create responsive and user-friendly interfaces.",
@@ -19,6 +25,22 @@ const experiences = [
       "Gained hands-on experience with the software development lifecycle, version control, and agile practices.",
     ],
     skills: ["JavaScript", "Node.js", "Express.js", "React.js", "MongoDB", "REST APIs"],
+  },
+  {
+    role: "Full Stack Developer Intern",
+    company: "Ricoz Innovation",
+    type: "Internship",
+    period: "Jul 2026 — Dec 2026",
+    duration: "6 mos",
+    location: "India",
+    repo: "https://github.com/Yash-kitcoek/Ricoz_inn_solarflow_internship",
+    bullets: [
+      "Built SolarFlow OS, a MERN-style full-stack solar installation workflow platform: Next.js (App Router) frontend and Express.js REST API on MongoDB.",
+      "Implemented JWT authentication (httpOnly cookies) and role-based access control (RBAC) for five user roles, with server-enforced authorization and an admin approval workflow.",
+      "Delivered project tracking, permit checklists with overdue flags, net-metering tracking and a contractor milestone flow with photo and invoice uploads.",
+      "Secured the API with zod validation, rate limiting, helmet and validated uploads; added automated backend tests and a Docker Compose MongoDB setup.",
+    ],
+    skills: ["Next.js", "Express.js", "MongoDB", "JWT", "RBAC", "REST APIs", "Docker"],
   },
 ];
 
@@ -66,6 +88,16 @@ export function Experience() {
                   </li>
                 ))}
               </ul>
+              {exp.repo && (
+                <a
+                  href={exp.repo}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mb-1"
+                >
+                  <Github className="w-4 h-4" /> View internship code on GitHub
+                </a>
+              )}
               <div className="flex flex-wrap gap-2 mt-4">
                 {exp.skills.map((t) => (
                   <span

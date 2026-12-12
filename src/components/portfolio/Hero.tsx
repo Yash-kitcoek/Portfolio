@@ -3,7 +3,7 @@ import { Github, Linkedin, Code2, ArrowRight, Download, Mail } from "lucide-reac
 import { useEffect, useState } from "react";
 const AVATAR_URL = "https://github.com/Yash-kitcoek.png";
 
-const titles = ["Full-Stack Developer", "AI/ML Engineer", "Systems Builder", "Problem Solver"];
+const titles = ["Full-Stack Developer", "AI/ML Engineer", "Software Developer", "Problem Solver"];
 
 export function Hero() {
   const [idx, setIdx] = useState(0);
@@ -44,7 +44,7 @@ export function Hero() {
         >
           <div className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs mb-6 font-mono">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            Open to internship opportunities
+            Open to SDE / Full-Stack / AI-ML internships
           </div>
           <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.1] sm:leading-[1.05] mb-4">
             Hi, I'm <span className="text-gradient">Yash Gaikwad</span>
@@ -54,8 +54,9 @@ export function Hero() {
             <span className="inline-block w-1 h-6 sm:h-7 bg-primary ml-1 animate-pulse align-middle" />
           </div>
           <p className="text-muted-foreground text-base sm:text-lg max-w-xl mb-8 leading-relaxed">
-            B.Tech CSE (AI/ML) student who independently designs, builds, and ships full-stack and
-            AI-powered systems end-to-end — from database schema through production deployment.
+            B.Tech CSE (AI &amp; ML) student and former Full Stack Developer Intern at Ricoz Innovation. I design,
+            build, and ship full-stack and AI-powered systems end-to-end — RAG, LLM and computer-vision
+            apps included — with 200+ LeetCode problems solved.
           </p>
           <div className="flex flex-wrap gap-3 mb-8">
             <a href="#projects" className="inline-flex items-center gap-2 bg-gradient-primary text-primary-foreground px-6 py-3 rounded-xl font-medium hover:shadow-glow transition-all hover:-translate-y-0.5">
@@ -75,7 +76,7 @@ export function Hero() {
           <div className="flex gap-3">
             {[
               { icon: Github, href: "https://github.com/Yash-kitcoek" },
-              { icon: Linkedin, href: "https://www.linkedin.com/in/yash-gaikwad-76412231a/" },
+              { icon: Linkedin, href: "https://www.linkedin.com/in/yash-gaikwad06/" },
               { icon: Code2, href: "https://leetcode.com/u/Yash__12345/" },
             ].map((s, i) => (
               <a key={i} href={s.href} target="_blank" rel="noreferrer" className="glass w-11 h-11 grid place-items-center rounded-xl hover:bg-gradient-primary hover:text-primary-foreground transition-all hover:-translate-y-0.5">
