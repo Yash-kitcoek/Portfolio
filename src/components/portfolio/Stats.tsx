@@ -3,7 +3,7 @@ import { Boxes, Code2, Trophy, Briefcase } from "lucide-react";
 
 const stats = [
   { icon: Code2, value: "200+", label: "LeetCode Problems Solved" },
-  { icon: Boxes, value: "8", label: "Full-Stack & AI Projects Built" },
+  { icon: Boxes, value: "4", label: "Full-Stack & AI Projects Built" },
   { icon: Trophy, value: "4", label: "Hackathon & Competition Awards" },
   { icon: Briefcase, value: "2", label: "Internships (Full-Stack & AI Web)" },
 ];

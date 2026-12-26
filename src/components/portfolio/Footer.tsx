@@ -11,7 +11,7 @@ export function Footer() {
           <p className="text-sm text-muted-foreground mt-3">Designing, building, and shipping — one commit at a time.</p>
         </div>
         <div className="flex flex-wrap gap-x-4 gap-y-2 justify-center text-sm">
-          {["About", "Experience", "Skills", "Projects", "Approach", "Resume", "Achievements", "Contact"].map((l) => (
+          {["About", "Experience", "Skills", "Projects", "Approach", "Achievements", "Contact"].map((l) => (
             <a key={l} href={`#${l.toLowerCase()}`} className="text-muted-foreground hover:text-foreground transition-colors">{l}</a>
           ))}
         </div>

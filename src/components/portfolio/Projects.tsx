@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Section } from "./Section";
-import { ExternalLink, Github, MapPin, Search, BrainCircuit, Clapperboard, Utensils, BookOpen, Sparkles, Sun } from "lucide-react";
+import { ExternalLink, Github, Utensils, BookOpen, Sparkles, Sun } from "lucide-react";
 
 const projects = [
   {
@@ -77,82 +77,6 @@ const projects = [
     icon: Sun,
     demo: null,
     github: "https://github.com/Yash-kitcoek/Ricoz_inn_solarflow_internship",
-  },
-  {
-    title: "GoTrip",
-    tag: "Full-Stack Property Rental Platform",
-    status: "Solo Project",
-    description:
-      "A full-stack rental platform spanning 5 database models and 20 REST endpoints — listings, reviews, bookings, and wishlists across 10 listing categories — with complete CRUD workflows.",
-    tech: ["Node.js", "Express.js", "MongoDB Atlas", "EJS", "Bootstrap 5", "Passport.js", "Cloudinary"],
-    features: [
-      "5 models, 20 REST endpoints",
-      "Passport.js auth + persistent sessions",
-      "Dual-layer validation (Joi + Mongoose)",
-      "Cloudinary multi-image upload",
-      "Deployed on Vercel (serverless)",
-      "MongoDB Atlas in production",
-    ],
-    icon: MapPin,
-    demo: "https://go-trip-gamma.vercel.app/listings",
-    github: "https://github.com/Yash-kitcoek/GoTrip",
-  },
-  {
-    title: "FindMate",
-    tag: "AI-Powered Campus Lost & Found Platform",
-    status: "College Team Project",
-    description:
-      "A role-based portal for reporting and recovering lost campus items. Led the frontend — 25 EJS templates (~4,400 lines) — and integrated a Flask AI matching microservice built by the team.",
-    tech: ["Node.js", "Express.js", "EJS", "Tailwind CSS", "Passport.js", "Cloudinary", "Flask"],
-    features: [
-      "Primary frontend contributor",
-      "25 EJS templates (~4,400 lines)",
-      "Passport.js auth + Cloudinary uploads",
-      "AI matching: 6 weighted signals",
-      "Admin review flows",
-      "Deployed on Render",
-    ],
-    icon: Search,
-    demo: "https://findmate.onrender.com/",
-    github: "https://github.com/Yash-kitcoek/FindMate---Lost-and-Found-Platform",
-  },
-  {
-    title: "KnowledgeOS",
-    tag: "AI-Powered Multi-Source Knowledge Assistant",
-    status: "Solo Project",
-    description:
-      "A FastAPI ingestion service that turns documents, images, and audio/video into a searchable knowledge base, with a retrieval-augmented answering loop over transcript chunks.",
-    tech: ["Python", "FastAPI", "Whisper", "Tesseract OCR", "Ollama (Llama 3)"],
-    features: [
-      "14 supported source file types",
-      "OCR + Whisper transcription",
-      "RAG loop via Ollama embeddings",
-      "Cosine-similarity chunk retrieval",
-      "Citations with timestamps",
-      "Staged architecture roadmap",
-    ],
-    icon: BrainCircuit,
-    demo: null,
-    github: "https://github.com/Yash-kitcoek/KnowledgeOS-AI-Powered-Multi-Source-Knowledge-Assistant",
-  },
-  {
-    title: "VidSnapAI",
-    tag: "AI-Powered TikTok Reel Generator",
-    status: "Solo Project",
-    description:
-      "A Flask app that converts uploaded images into 1080×1920 vertical video reels, with AI voiceover generation and an async background rendering worker.",
-    tech: ["Flask", "Python", "FFmpeg", "ElevenLabs API", "SQLite", "Docker"],
-    features: [
-      "25MB uploads, 4 image formats",
-      "1080×1920 FFmpeg video output",
-      "ElevenLabs AI voiceover (TTS)",
-      "Async polling render worker",
-      "Dockerized (docker-compose)",
-      "GitHub Actions CI on every push",
-    ],
-    icon: Clapperboard,
-    demo: null,
-    github: "https://github.com/Yash-kitcoek/-VidSnapAI---An-AI-Powered-TikTok-Reel-Generator",
   },
 ];
 

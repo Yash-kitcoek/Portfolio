@@ -24,7 +24,7 @@ export function About() {
             I'm <span className="text-gradient font-semibold">Yash Gaikwad</span>, a B.Tech Computer Science &amp; Engineering student specialising in <span className="text-foreground font-medium">Artificial Intelligence &amp; Machine Learning</span> at Kolhapur Institute of Technology (CGPA 8.2, graduating 2028). I design, build, and deploy full-stack and AI-powered systems end-to-end — from database schema through production deployment.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            As a Full Stack Developer Intern at Ricoz Innovation I built SolarFlow OS — a role-based solar installation workflow platform on Next.js, Express and MongoDB. My own projects include NutriVision (YOLO food detection, Whisper voice logging and RAG diet coaching), Thinkly (a RAG study assistant) and Lumora (an AI productivity platform), all live and deployed, alongside a property rental platform, a campus lost &amp; found portal and AI tools for video and knowledge retrieval.
+            As a Full Stack Developer Intern at Ricoz Innovation I built SolarFlow OS — a role-based solar installation workflow platform on Next.js, Express and MongoDB. My own projects include NutriVision (YOLO food detection, Whisper voice logging and RAG diet coaching), Thinkly (a RAG study assistant) and Lumora (an AI productivity platform), all live and deployed.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             I've solved 200+ problems on LeetCode, won and placed at several hackathons, and I'm looking for an SDE, Full-Stack or AI/ML internship where I can ship real features from day one.

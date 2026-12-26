@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Code2, ArrowRight, Download, Mail } from "lucide-react";
+import { Github, Linkedin, Code2, ArrowRight, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 const AVATAR_URL = "https://github.com/Yash-kitcoek.png";
 
@@ -64,13 +64,6 @@ export function Hero() {
             </a>
             <a href="#contact" className="inline-flex items-center gap-2 glass px-6 py-3 rounded-xl font-medium hover:bg-white/10 transition-colors">
               <Mail className="w-4 h-4" /> Contact Me
-            </a>
-            <a
-              href="/Yash_Gaikwad_Resume.pdf"
-              download="Yash_Gaikwad_Resume.pdf"
-              className="inline-flex items-center gap-2 glass px-6 py-3 rounded-xl font-medium hover:bg-white/10 transition-colors"
-            >
-              <Download className="w-4 h-4" /> Resume
             </a>
           </div>
           <div className="flex gap-3">

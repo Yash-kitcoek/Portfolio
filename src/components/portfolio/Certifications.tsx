@@ -19,7 +19,7 @@ export function Certifications() {
   return (
     <Section
       id="achievements"
-      index="08"
+      index="07"
       eyebrow="Achievements"
       title="Achievements & Certifications"
       subtitle="Hackathons, competitive coding and continuous learning."
