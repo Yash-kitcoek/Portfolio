@@ -64,7 +64,7 @@ export function Contact() {
 
   return (
     <Section id="contact" index="09" eyebrow="Contact" title="Let's Build Together" subtitle="Have an opportunity, project, or just want to say hi? Drop a message.">
-      <div className="grid lg:grid-cols-5 gap-8 max-w-5xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 max-w-5xl mx-auto">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -118,8 +118,8 @@ export function Contact() {
         </motion.div>
 
         <motion.form
-          initial={{ opacity: 0, x: 20 }}
-          whileInView={{ opacity: 1, x: 0 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           onSubmit={submit}
           className="lg:col-span-3 glass rounded-3xl p-7 space-y-4"
