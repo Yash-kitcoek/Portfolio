@@ -12,11 +12,10 @@ import { Certifications } from "./components/portfolio/Certifications";
 import { Contact } from "./components/portfolio/Contact";
 import { Footer } from "./components/portfolio/Footer";
 import { BackToTop } from "./components/portfolio/BackToTop";
-import { ThemePicker } from "./components/portfolio/ThemePicker";
 
 export default function App() {
   return (
-    <div className="min-h-screen relative">
+    <div>
       <Navbar />
       <main>
         <Hero />
@@ -32,7 +31,6 @@ export default function App() {
       </main>
       <Footer />
       <BackToTop />
-      <ThemePicker />
       <Toaster />
     </div>
   );
