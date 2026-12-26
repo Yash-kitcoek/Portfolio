@@ -64,31 +64,36 @@
   --card-foreground: oklch(0.96 0.008 250);
   --popover: oklch(0.225 0.038 250);
   --popover-foreground: oklch(0.96 0.008 250);
-  --primary: oklch(0.79 0.15 75);
   --primary-foreground: oklch(0.16 0.03 250);
   --secondary: oklch(0.29 0.04 255);
   --secondary-foreground: oklch(0.96 0.008 250);
   --muted: oklch(0.25 0.032 252);
   --muted-foreground: oklch(0.68 0.025 250);
-  --accent: oklch(0.75 0.11 195);
   --accent-foreground: oklch(0.15 0.03 250);
   --destructive: oklch(0.64 0.21 25);
   --destructive-foreground: oklch(0.97 0.01 250);
   --border: oklch(0.34 0.04 252 / 55%);
   --input: oklch(0.29 0.04 252);
-  --ring: oklch(0.79 0.15 75);
-  --glow: oklch(0.79 0.15 75);
-  --glow-2: oklch(0.75 0.11 195);
+  --ring: var(--primary);
+  --glow: var(--primary);
+  --glow-2: var(--accent);
 
-  --gradient-primary: linear-gradient(135deg, oklch(0.79 0.15 75), oklch(0.75 0.11 195));
-  --gradient-mesh: radial-gradient(at 15% 15%, oklch(0.79 0.15 75 / 0.10) 0px, transparent 45%),
-                   radial-gradient(at 85% 25%, oklch(0.75 0.11 195 / 0.12) 0px, transparent 45%),
+  --gradient-primary: linear-gradient(135deg, var(--primary), var(--accent));
+  --gradient-mesh: radial-gradient(at 15% 15%, color-mix(in oklab, var(--primary) 10%, transparent) 0px, transparent 45%),
+                   radial-gradient(at 85% 25%, color-mix(in oklab, var(--accent) 12%, transparent) 0px, transparent 45%),
                    radial-gradient(at 50% 90%, oklch(0.5 0.06 250 / 0.15) 0px, transparent 55%);
-  --shadow-glow: 0 0 50px oklch(0.79 0.15 75 / 0.3);
-  --shadow-glow-accent: 0 0 50px oklch(0.75 0.11 195 / 0.3);
+  --shadow-glow: 0 0 50px color-mix(in oklab, var(--primary) 30%, transparent);
+  --shadow-glow-accent: 0 0 50px color-mix(in oklab, var(--accent) 30%, transparent);
   --shadow-elegant: 0 20px 50px -20px oklch(0 0 0 / 0.5);
   --grid-line: oklch(0.96 0.008 250 / 0.045);
 }
+
+/* Colour themes, switched by ThemePicker.tsx. Keep both colours light: button text on them is dark. */
+:root, [data-theme="amber"] { --primary: oklch(0.79 0.15 75); --accent: oklch(0.75 0.11 195); }
+[data-theme="violet"] { --primary: oklch(0.74 0.15 300); --accent: oklch(0.78 0.13 350); }
+[data-theme="blue"] { --primary: oklch(0.74 0.13 245); --accent: oklch(0.82 0.12 200); }
+[data-theme="green"] { --primary: oklch(0.78 0.16 155); --accent: oklch(0.85 0.15 115); }
+[data-theme="rose"] { --primary: oklch(0.74 0.16 10); --accent: oklch(0.82 0.13 65); }
 
 @layer base {
   * { border-color: var(--color-border); }
@@ -105,7 +110,7 @@
     background-attachment: fixed;
   }
   h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
-  ::selection { background: oklch(0.79 0.15 75 / 0.35); }
+  ::selection { background: color-mix(in oklab, var(--primary) 35%, transparent); }
   ::-webkit-scrollbar { width: 10px; height: 10px; }
   ::-webkit-scrollbar-track { background: var(--background); }
   ::-webkit-scrollbar-thumb { background: var(--gradient-primary); border-radius: 10px; }

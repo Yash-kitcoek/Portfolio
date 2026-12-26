@@ -2,30 +2,7 @@ import { motion } from "framer-motion";
 import { Section } from "./Section";
 import { Briefcase, Calendar, MapPin, Github } from "lucide-react";
 
-function monthsSince(y: number, m: number) {
-  const now = new Date();
-  return Math.max(1, (now.getFullYear() - y) * 12 + (now.getMonth() - m) + 1);
-}
-
 const experiences = [
-  {
-    role: "AI Web Development Intern",
-    company: "InAmigos Foundation (IAF)",
-    type: "Internship",
-    period: "Aug 2026 — Present",
-    duration: `${monthsSince(2026, 7)} mos`,
-    location: "Kolhapur, Maharashtra, India · Remote",
-    repo: null as string | null,
-    bullets: [
-      "Developed and maintained AI-powered web applications using modern web technologies.",
-      "Worked on frontend and backend development to create responsive and user-friendly interfaces.",
-      "Integrated AI/ML features into web applications to enhance user experience and automation.",
-      "Collaborated with team members on project development, testing, and deployment.",
-      "Participated in problem-solving, debugging, and performance optimization of web applications.",
-      "Gained hands-on experience with the software development lifecycle, version control, and agile practices.",
-    ],
-    skills: ["JavaScript", "Node.js", "Express.js", "React.js", "MongoDB", "REST APIs"],
-  },
   {
     role: "Full Stack Developer Intern",
     company: "Ricoz Innovation",
